@@ -6,9 +6,9 @@ $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
 
 $debounceSeconds = 15
-$ignore = '\\(node_modules|\.next|out|\.git)(\\|$)|\.env\.local$|tsconfig\.tsbuildinfo$'
+$global:ignore = '\\(node_modules|\.next|out|\.git)(\\|$)|\.env\.local$|tsconfig\.tsbuildinfo$'
 
-$script:lastChange = $null
+$global:lastChange = $null
 
 $watcher = New-Object System.IO.FileSystemWatcher $root
 $watcher.IncludeSubdirectories = $true
@@ -16,7 +16,7 @@ $watcher.EnableRaisingEvents = $true
 
 $onChange = {
     $path = $Event.SourceEventArgs.FullPath
-    if ($path -notmatch $ignore) { $script:lastChange = Get-Date }
+    if ($path -notmatch $global:ignore) { $global:lastChange = Get-Date }
 }
 
 Register-ObjectEvent $watcher Changed -Action $onChange | Out-Null
@@ -28,8 +28,8 @@ Write-Host "Watching $root - auto commit & push after $debounceSeconds s of no c
 
 while ($true) {
     Start-Sleep -Seconds 3
-    if ($script:lastChange -and ((Get-Date) - $script:lastChange).TotalSeconds -ge $debounceSeconds) {
-        $script:lastChange = $null
+    if ($global:lastChange -and ((Get-Date) - $global:lastChange).TotalSeconds -ge $debounceSeconds) {
+        $global:lastChange = $null
         git add -A
         git diff --cached --quiet
         if ($LASTEXITCODE -ne 0) {

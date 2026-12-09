@@ -45,39 +45,39 @@ function CollegeEmblem({ className }: { className?: string }) {
     >
       <path
         d="M28.5 4h7l1.4 5.5a22.5 22.5 0 0 1 5.1 2.1l4.9-2.9 5 5-2.9 4.9c.9 1.6 1.6 3.3 2.1 5.1L56.5 25v7l-5.5 1.4a22.5 22.5 0 0 1-2.1 5.1l2.9 4.9-5 5-4.9-2.9a22.5 22.5 0 0 1-5.1 2.1L35.5 53h-7l-1.4-5.5a22.5 22.5 0 0 1-5.1-2.1l-4.9 2.9-5-5 2.9-4.9a22.5 22.5 0 0 1-2.1-5.1L7.5 32v-7l5.5-1.4a22.5 22.5 0 0 1 2.1-5.1l-2.9-4.9 5-5 4.9 2.9a22.5 22.5 0 0 1 5.1-2.1L28.5 4Z"
-        stroke="#78350f"
+        stroke="white"
         strokeWidth="3"
         strokeLinejoin="round"
-        fill="#78350f"
+        fill="white"
         fillOpacity="0.14"
       />
       <circle
         cx="32"
         cy="28.5"
         r="16.5"
-        fill="#fde68a"
+        fill="#9d174d"
         fillOpacity="0.55"
-        stroke="#78350f"
+        stroke="white"
         strokeWidth="2.4"
       />
       <path
         d="M20.5 34.5c3.2-1.8 7.4-1.8 11.5.5 4.1-2.3 8.3-2.3 11.5-.5V25c-3.2-1.8-7.4-1.8-11.5.5-4.1-2.3-8.3-2.3-11.5-.5v9.5Z"
-        stroke="#78350f"
+        stroke="white"
         strokeWidth="2"
         strokeLinejoin="round"
-        fill="#78350f"
+        fill="white"
         fillOpacity="0.18"
       />
-      <path d="M32 25.5v9.5" stroke="#78350f" strokeWidth="1.8" />
+      <path d="M32 25.5v9.5" stroke="white" strokeWidth="1.8" />
       <path
         d="M32 23.5v-7.5M32 19.5l-4-2.5M32 19.5l4-2.5"
-        stroke="#78350f"
+        stroke="white"
         strokeWidth="1.8"
         strokeLinecap="round"
       />
-      <circle cx="32" cy="15" r="1.6" fill="#78350f" />
-      <circle cx="27.5" cy="16.8" r="1.3" fill="#78350f" />
-      <circle cx="36.5" cy="16.8" r="1.3" fill="#78350f" />
+      <circle cx="32" cy="15" r="1.6" fill="white" />
+      <circle cx="27.5" cy="16.8" r="1.3" fill="white" />
+      <circle cx="36.5" cy="16.8" r="1.3" fill="white" />
     </svg>
   );
 }
@@ -209,10 +209,10 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-amber-50 via-white to-yellow-50 px-4 py-8 sm:px-6 lg:px-8">
-      <div className="w-full max-w-md overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-2xl shadow-amber-900/10">
-        {/* Top Yellow-and-White College Banner */}
-        <div className="relative overflow-hidden bg-gradient-to-r from-amber-400 via-yellow-400 to-yellow-300 px-6 py-7 text-amber-950">
+    <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-pink-50 via-white to-rose-50 px-4 py-8 sm:px-6 lg:px-8">
+      <div className="w-full max-w-md overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-2xl shadow-pink-900/10">
+        {/* Top Pink-and-White College Banner */}
+        <div className="relative overflow-hidden bg-gradient-to-r from-pink-600 via-pink-500 to-rose-400 px-6 py-7 text-white">
           <svg
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 h-full w-full opacity-20"
@@ -223,18 +223,18 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
               cx="12%"
               cy="105%"
               r="75"
-              fill="#fef08a"
+              fill="#fbcfe8"
               fillOpacity="0.18"
             />
           </svg>
           <div className="relative z-10 flex flex-col items-center text-center">
-            <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/50 p-2 shadow-lg ring-1 ring-amber-700/20 backdrop-blur-md">
+            <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 p-2 shadow-lg ring-1 ring-white/25 backdrop-blur-md">
               <CollegeEmblem className="h-full w-full" />
             </div>
             <h1 className="text-xl font-bold tracking-tight">
               ระบบจัดการข้อมูลนักเรียน
             </h1>
-            <p className="mt-1 text-xs font-medium text-amber-900 sm:text-sm">
+            <p className="mt-1 text-xs font-medium text-pink-100 sm:text-sm">
               วิทยาลัยเทคนิคระยอง • เข้าสู่ระบบเพื่อใช้งาน
             </p>
           </div>
@@ -256,7 +256,7 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
               disabled={submitting}
               className={`min-h-[42px] rounded-xl text-sm font-semibold transition-all ${
                 mode === "signin"
-                  ? "bg-white text-amber-700 shadow-sm ring-1 ring-slate-200/80"
+                  ? "bg-white text-pink-700 shadow-sm ring-1 ring-slate-200/80"
                   : "text-slate-600 hover:text-slate-900"
               }`}
             >
@@ -270,7 +270,7 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
               disabled={submitting}
               className={`min-h-[42px] rounded-xl text-sm font-semibold transition-all ${
                 mode === "signup"
-                  ? "bg-white text-amber-700 shadow-sm ring-1 ring-slate-200/80"
+                  ? "bg-white text-pink-700 shadow-sm ring-1 ring-slate-200/80"
                   : "text-slate-600 hover:text-slate-900"
               }`}
             >
@@ -331,7 +331,7 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
                   className={`min-h-[44px] w-full rounded-xl border bg-white py-2.5 pl-10 pr-3.5 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:outline-none focus:ring-2 disabled:bg-slate-50 disabled:text-slate-500 ${
                     errors.email
                       ? "border-rose-300 focus:border-rose-500 focus:ring-rose-500/20"
-                      : "border-slate-300 focus:border-amber-500 focus:ring-amber-500/25"
+                      : "border-slate-300 focus:border-pink-500 focus:ring-pink-500/25"
                   }`}
                 />
               </div>
@@ -379,7 +379,7 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
                   className={`min-h-[44px] w-full rounded-xl border bg-white py-2.5 pl-10 pr-11 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:outline-none focus:ring-2 disabled:bg-slate-50 disabled:text-slate-500 ${
                     errors.password
                       ? "border-rose-300 focus:border-rose-500 focus:ring-rose-500/20"
-                      : "border-slate-300 focus:border-amber-500 focus:ring-amber-500/25"
+                      : "border-slate-300 focus:border-pink-500 focus:ring-pink-500/25"
                   }`}
                 />
                 <button
@@ -444,7 +444,7 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
                     className={`min-h-[44px] w-full rounded-xl border bg-white py-2.5 pl-10 pr-11 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:outline-none focus:ring-2 disabled:bg-slate-50 disabled:text-slate-500 ${
                       errors.confirmPassword
                         ? "border-rose-300 focus:border-rose-500 focus:ring-rose-500/20"
-                        : "border-slate-300 focus:border-amber-500 focus:ring-amber-500/25"
+                        : "border-slate-300 focus:border-pink-500 focus:ring-pink-500/25"
                     }`}
                   />
                   <button
@@ -480,7 +480,7 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
             <button
               type="submit"
               disabled={isBusy}
-              className="mt-2 inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-amber-500 via-yellow-400 to-yellow-300 px-5 py-2.5 text-sm font-bold text-amber-950 shadow-md shadow-amber-500/30 transition-all hover:from-amber-600 hover:via-amber-500 hover:to-yellow-400 focus:outline-none focus:ring-2 focus:ring-amber-500/40 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
+              className="mt-2 inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-pink-600 via-pink-500 to-rose-400 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-pink-500/30 transition-all hover:from-pink-700 hover:via-pink-600 hover:to-rose-500 focus:outline-none focus:ring-2 focus:ring-pink-500/40 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {submitting ? (
                 <>
@@ -534,7 +534,7 @@ export function AuthGate({ onAuthSuccess }: AuthGateProps) {
 
           {/* Security Footer Note */}
           <div className="mt-6 flex items-center justify-center gap-1.5 border-t border-slate-100 pt-4 text-xs text-slate-400">
-            <ShieldCheck className="h-4 w-4 text-amber-500" />
+            <ShieldCheck className="h-4 w-4 text-pink-500" />
             <span>ปกป้องข้อมูลด้วย Supabase Authentication &amp; RLS</span>
           </div>
         </div>
