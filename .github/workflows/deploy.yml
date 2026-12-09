@@ -35,8 +35,9 @@ jobs:
         run: npm run build
         env:
           GITHUB_PAGES: "true"
-          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
-          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+          # Public values (shipped to the browser anyway); access is enforced by RLS.
+          NEXT_PUBLIC_SUPABASE_URL: https://wnpaospjfqsecxccoqtd.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: sb_publishable_mlyzNhnyOofmAfq1WUgBtA_j3l9icC6
 
       - uses: actions/configure-pages@v5
 
